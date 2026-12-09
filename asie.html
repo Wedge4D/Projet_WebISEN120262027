@@ -1,11 +1,219 @@
-<!DOCTYPE html>
+
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Street Food Asie</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Street Food du monde - Asie</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    <h1>Street Food en Asie</h1>
+
+  <!-- HEADER -->
+  <header class="site-header wrap">
+    <a class="logo" href="index.html">ROULOTTE.</a>
+
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="#pays">Les pays</a>
+      <a href="#plats">Les spécialités</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero wrap asia-hero">
+      <div>
+        <p class="eyebrow">Street food autour du monde · Asie</p>
+
+        <h1>
+          L'Asie se découvre
+          <span class="accent">dans la rue.</span>
+        </h1>
+
+        <p class="lead">
+          Des rues animées de Tokyo aux marchés colorés de l'Inde,
+          découvre une cuisine riche en saveurs, en épices et en traditions.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn--primary" href="#plats">Découvrir les plats</a>
+          <a class="btn btn--outline" href="#pays">Explorer les pays</a>
+        </div>
+      </div>
+
+      <div class="slot asia-main-photo">
+        Photo : marché de street food asiatique de nuit
+      </div>
+    </section>
+
+    <!-- BANDEAU -->
+    <section class="countries">
+      <p>Japon · Inde · Vietnam</p>
+    </section>
+
+    <!-- PAYS -->
+    <section id="pays" class="section wrap">
+
+      <h2 class="section-title">Un continent, mille saveurs</h2>
+
+      <p class="section-intro">
+        Chaque pays possède sa propre identité culinaire.
+        Découvre trois destinations emblématiques de la street food asiatique.
+      </p>
+
+      <div class="grid-regions">
+
+        <article class="card">
+          <div class="slot">
+            Photo : rues et stands de nourriture au Japon
+          </div>
+          <h3>Japon</h3>
+          <p>
+            Une cuisine populaire et variée, entre spécialités
+            traditionnelles et petites bouchées à déguster dans la rue.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="slot">
+            Photo : marché de street food indien
+          </div>
+          <h3>Inde</h3>
+          <p>
+            Des marchés animés où les épices, les textures et les
+            saveurs se mélangent dans une cuisine pleine de caractère.
+          </p>
+        </article>
+
+        <article class="card">
+          <div class="slot">
+            Photo : stands de nourriture en Thaïlande
+          </div>
+          <h3>Thaïlande</h3>
+          <p>
+            Une cuisine réputée pour son équilibre entre le sucré,
+            le salé, l'acide et le piquant.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PLATS -->
+    <section id="plats" class="dark">
+
+      <div class="section wrap">
+
+        <h2 class="section-title">Les incontournables de la rue</h2>
+
+        <p class="section-intro">
+          Trois spécialités emblématiques à découvrir lors d'un voyage
+          culinaire à travers l'Asie.
+        </p>
+
+        <div class="grid-dishes">
+
+          <!-- TAKOYAKI -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              Photo : takoyaki japonais
+            </div>
+
+            <h3>Takoyaki</h3>
+
+            <p class="origin">Japon · Osaka</p>
+
+            <p class="desc">
+              Petites boules de pâte garnies de morceaux de poulpe,
+              cuites dans une plaque spéciale et recouvertes de sauce
+              takoyaki et de mayonnaise.
+            </p>
+          </article>
+
+          <!-- SAMOSA -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              Photo : samosas indiens
+            </div>
+
+            <h3>Samosa</h3>
+
+            <p class="origin">🇮🇳 Inde</p>
+
+            <p class="desc">
+              Beignets triangulaires croustillants, généralement garnis
+              de pommes de terre, de petits pois et d'épices.
+            </p>
+          </article>
+
+          <!-- PAD THAI -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              Photo : pad thaï traditionnel
+            </div>
+
+            <h3>Pad Thaï</h3>
+
+            <p class="origin">Thaïlande</p>
+
+            <p class="desc">
+              Nouilles de riz sautées au wok avec des œufs, des légumes,
+              des cacahuètes et une sauce aux saveurs sucrées et salées.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION DECOUVERTE -->
+    <section class="section wrap">
+
+      <div class="discovery">
+        <div>
+          <p class="eyebrow">Un voyage culinaire</p>
+
+          <h2 class="section-title">
+            Bien plus que de la nourriture.
+          </h2>
+
+          <p class="section-intro">
+            En Asie, la street food fait partie du quotidien.
+            Les marchés et les stands de rue sont des lieux de rencontre,
+            de partage et de découverte des traditions locales.
+          </p>
+
+          <a class="btn btn--primary" href="index.html">
+            Retour à l'accueil
+          </a>
+        </div>
+
+        <div class="slot discovery-photo">
+          Photo : marché asiatique animé
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <span>© 2026 Roulotte</span>
+
+      <span class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="#top">Contact</a>
+      </span>
+    </div>
+  </footer>
+
 </body>
 </html>
