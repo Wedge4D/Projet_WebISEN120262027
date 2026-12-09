@@ -159,3 +159,43 @@ h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
   .section { padding-top: 56px; padding-bottom: 56px; }
   .newsletter-box { padding: 28px; }
 }
+
+
+/* ---------- PAGE ASIE ---------- */
+
+.asia-hero {
+  padding-top: 40px;
+  padding-bottom: 72px;
+}
+
+.asia-main-photo {
+  aspect-ratio: 5 / 4;
+  min-height: 300px;
+}
+
+.discovery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 48px;
+  align-items: center;
+}
+
+.discovery-photo {
+  min-height: 300px;
+}
+
+/* Adaptation mobile */
+@media (max-width: 600px) {
+  .asia-hero {
+    padding-top: 24px;
+    padding-bottom: 48px;
+  }
+
+  .asia-main-photo {
+    min-height: 220px;
+  }
+
+  .discovery-photo {
+    min-height: 220px;
+  }
+}
