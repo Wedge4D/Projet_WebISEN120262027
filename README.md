@@ -4,23 +4,23 @@ Projet de web ISEN1 2026/2027
 Projet : Street food de differents pays du monde !
 
 -Europe :
-Italie
-Grece
+Italie : Arancini
+Grece : Gyros
 
 -Asie : 
-Japon
-Inde
-Viet nam
+Japon : Takoyaki
+Inde : Samosa
+Viet nam : Pad Thaï
 
 -Afrique :
-Maroc
-Senegal
+Maroc : Msemen
+Senegal : Fataya
 
 
 -Amerique du sud :
-Brésil
-Colombie
+Brésil : Coxinha   
+Colombie : Arepas
 
 -Oceanie :
-Australie
-Nouvelle zelande
+Australie : Meat Pie
+Nouvelle zelande : Fry bread
