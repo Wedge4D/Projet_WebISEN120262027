@@ -1,11 +1,10 @@
+
 <!doctype html>
 <html lang="fr">
-
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-
-  <title>Street food d'Europe - StreetBites</title>
+  <title>Street Food du monde - Europe</title>
 
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
@@ -14,286 +13,224 @@
 
 <body>
 
-  <header class="site-header wrap">
-
+  <!-- HEADER -->
+  <header class="site-header wrap" id="top">
     <a class="logo" href="index.html">STREETBITES.</a>
 
     <nav class="nav">
       <a href="index.html">Accueil</a>
-      <a href="#countries">Les pays</a>
-      <a href="#discover">Découvrir</a>
+      <a href="#pays">Les pays</a>
+      <a href="#plats">Les spécialités</a>
     </nav>
-
   </header>
-
 
   <main>
 
-    <!-- PRESENTATION EUROPE -->
-
-    <section class="europe-hero wrap">
-
-      <div class="hero-content">
-
-        <p class="eyebrow">Le tour du monde / Europe</p>
+    <!-- HERO -->
+    <section class="hero wrap asia-hero">
+      <div>
+        <p class="eyebrow">Street food autour du monde · Europe</p>
 
         <h1>
-          L'Europe<br>
-          <span class="accent">à croquer.</span>
+          L'Europe se découvre
+          <span class="accent">dans la rue.</span>
         </h1>
 
         <p class="lead">
-          Des ruelles italiennes aux marchés grecs,
-          découvre les spécialités qui font la richesse
-          de la cuisine de rue européenne.
+          Des ruelles italiennes aux marchés grecs, découvre
+          une cuisine généreuse, riche en traditions et en saveurs.
+          Un voyage culinaire au cœur des rues européennes.
         </p>
 
         <div class="actions">
-          <a href="#countries" class="btn btn--primary">
-            Explorer l'Europe
-          </a>
+          <a class="btn btn--primary" href="#plats">Découvrir les plats</a>
+          <a class="btn btn--outline" href="#pays">Explorer les pays</a>
+        </div>
+      </div>
 
-          <a href="../index.html" class="btn btn--outline">
+      <div class="slot asia-main-photo">
+        Photo : marché de street food européen
+      </div>
+    </section>
+
+    <!-- BANDEAU -->
+    <section class="countries">
+      <p>Italie · Grèce · Espagne</p>
+    </section>
+
+    <!-- PAYS -->
+    <section id="pays" class="section wrap">
+
+      <h2 class="section-title">Un continent, mille saveurs</h2>
+
+      <p class="section-intro">
+        Chaque pays possède sa propre identité culinaire.
+        Découvre trois destinations emblématiques de la street food européenne.
+      </p>
+
+      <div class="grid-regions">
+
+        <!-- ITALIE -->
+        <article class="card">
+          <div class="slot">
+            Photo : marché de street food italien
+          </div>
+
+          <h3>Italie</h3>
+
+          <p>
+            Une cuisine généreuse et authentique, connue pour ses
+            recettes traditionnelles, ses produits locaux et ses
+            nombreuses spécialités à déguster dans la rue.
+          </p>
+        </article>
+
+        <!-- GRECE -->
+        <article class="card">
+          <div class="slot">
+            Photo : stand de street food grecque
+          </div>
+
+          <h3>Grèce</h3>
+
+          <p>
+            Une cuisine méditerranéenne aux saveurs fraîches,
+            mêlant légumes, viandes grillées, herbes aromatiques
+            et spécialités traditionnelles.
+          </p>
+        </article>
+
+        <!-- ESPAGNE -->
+        <article class="card">
+          <div class="slot">
+            Photo : marché de street food espagnol
+          </div>
+
+          <h3>Espagne</h3>
+
+          <p>
+            Une cuisine conviviale et variée, entre tapas,
+            spécialités frites et douceurs sucrées que l'on
+            retrouve dans les rues et les marchés.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- PLATS -->
+    <section id="plats" class="dark">
+
+      <div class="section wrap">
+
+        <h2 class="section-title">Les incontournables de la rue</h2>
+
+        <p class="section-intro">
+          Trois spécialités emblématiques à découvrir lors d'un voyage
+          culinaire à travers l'Europe.
+        </p>
+
+        <div class="grid-dishes">
+
+          <!-- ARANCINI -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              Photo : arancini italiens
+            </div>
+
+            <h3>Arancini</h3>
+
+            <p class="origin">Italie · Sicile</p>
+
+            <p class="desc">
+              Boules de riz panées et frites, généralement garnies
+              de sauce tomate, de viande ou de mozzarella.
+              Une spécialité sicilienne croustillante et savoureuse.
+            </p>
+          </article>
+
+          <!-- GYROS -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              Photo : gyros grec dans un pain pita
+            </div>
+
+            <h3>Gyros</h3>
+
+            <p class="origin">Grèce</p>
+
+            <p class="desc">
+              Pain pita garni de viande grillée, de tomates,
+              d'oignons et de sauce tzatziki. Un plat populaire
+              souvent dégusté sur le pouce.
+            </p>
+          </article>
+
+          <!-- CHURROS -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              Photo : churros espagnols
+            </div>
+
+            <h3>Churros</h3>
+
+            <p class="origin">Espagne</p>
+
+            <p class="desc">
+              Pâtisseries allongées à base de pâte frite,
+              croustillantes à l'extérieur et moelleuses à l'intérieur.
+              Elles sont souvent saupoudrées de sucre et accompagnées
+              de chocolat chaud.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION DECOUVERTE -->
+    <section class="section wrap">
+
+      <div class="discovery">
+        <div>
+          <p class="eyebrow">Un voyage culinaire</p>
+
+          <h2 class="section-title">
+            Bien plus que de la nourriture.
+          </h2>
+
+          <p class="section-intro">
+            En Europe, la street food fait partie du patrimoine
+            gastronomique. Des marchés italiens aux petites rues
+            espagnoles, les stands de nourriture sont des lieux
+            de rencontre, de partage et de découverte des
+            traditions locales.
+          </p>
+
+          <a class="btn btn--primary" href="index.html">
             Retour à l'accueil
           </a>
         </div>
 
-      </div>
-
-      <div class="hero-image">
-
-        <img src="../images/europe-hero.jpg" alt="Street food européenne">
-
-        <span class="image-label">
-          Un voyage gourmand
-        </span>
-
-      </div>
-
-    </section>
-
-
-    <!-- BANDEAU DES PAYS -->
-
-    <section class="countries">
-
-      <p>
-        ITALIE &nbsp; • &nbsp; GRÈCE &nbsp; • &nbsp; ESPAGNE
-        &nbsp; • &nbsp; FRANCE
-      </p>
-
-    </section>
-
-
-    <!-- INTRODUCTION -->
-
-    <section class="section wrap" id="countries">
-
-      <p class="eyebrow">Destination numéro 01</p>
-
-      <h2 class="section-title">
-        Un continent, mille saveurs.
-      </h2>
-
-      <p class="section-intro">
-        Chaque pays possède ses propres traditions culinaires.
-        Entre recettes populaires, produits locaux et savoir-faire,
-        la street food européenne raconte l'histoire de ses habitants.
-      </p>
-
-
-      <!-- PREMIER PAYS -->
-
-      <div class="country-section">
-
-        <div class="country-heading">
-
-          <div>
-            <p class="eyebrow">01 / Premier pays</p>
-            <h2>🇮🇹 Italie</h2>
-          </div>
-
-          <p class="country-description">
-            Une cuisine généreuse, des recettes traditionnelles
-            et des spécialités que l'on retrouve à chaque coin de rue.
-          </p>
-
+        <div class="slot discovery-photo">
+          Photo : marché européen animé
         </div>
-
-
-        <div class="food-grid">
-
-          <article class="food-card">
-
-            <div class="food-image">
-              <img src="../images/plat-1.jpg" alt="Premier plat italien">
-
-              <span class="food-number">01</span>
-            </div>
-
-            <div class="food-content">
-
-              <p class="food-category">Spécialité salée</p>
-
-              <h3>Nom du plat 1</h3>
-
-              <p>
-                Écris ici une description du plat, ses ingrédients
-                et ce qui le rend particulier.
-              </p>
-
-            </div>
-
-          </article>
-
-
-          <article class="food-card">
-
-            <div class="food-image">
-              <img src="../images/plat-2.jpg" alt="Deuxième plat italien">
-
-              <span class="food-number">02</span>
-            </div>
-
-            <div class="food-content">
-
-              <p class="food-category">Spécialité traditionnelle</p>
-
-              <h3>Nom du plat 2</h3>
-
-              <p>
-                Écris ici une description du plat, son origine
-                et la manière dont il est préparé.
-              </p>
-
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-
-
-      <!-- DEUXIEME PAYS -->
-
-      <div class="country-section">
-
-        <div class="country-heading">
-
-          <div>
-            <p class="eyebrow">02 / Deuxième pays</p>
-            <h2>🇬🇷 Grèce</h2>
-          </div>
-
-          <p class="country-description">
-            Des saveurs méditerranéennes, des produits frais
-            et une cuisine conviviale à déguster sur le pouce.
-          </p>
-
-        </div>
-
-
-        <div class="food-grid">
-
-          <article class="food-card">
-
-            <div class="food-image">
-              <img src="../images/plat-3.jpg" alt="Premier plat grec">
-
-              <span class="food-number">03</span>
-            </div>
-
-            <div class="food-content">
-
-              <p class="food-category">Spécialité salée</p>
-
-              <h3>Nom du plat 3</h3>
-
-              <p>
-                Écris ici une description du plat et de ses
-                principaux ingrédients.
-              </p>
-
-            </div>
-
-          </article>
-
-
-          <article class="food-card">
-
-            <div class="food-image">
-              <img src="../images/plat-4.jpg" alt="Deuxième plat grec">
-
-              <span class="food-number">04</span>
-            </div>
-
-            <div class="food-content">
-
-              <p class="food-category">Spécialité locale</p>
-
-              <h3>Nom du plat 4</h3>
-
-              <p>
-                Écris ici une description du plat, de son histoire
-                et de sa place dans la cuisine locale.
-              </p>
-
-            </div>
-
-          </article>
-
-        </div>
-
-      </div>
-
-    </section>
-
-
-    <!-- SECTION DECOUVERTE -->
-
-    <section class="dark" id="discover">
-
-      <div class="section wrap discover-section">
-
-        <p class="eyebrow">L'Europe en quelques mots</p>
-
-        <h2 class="section-title">
-          Bien plus que de la nourriture.
-        </h2>
-
-        <p class="section-intro">
-          La street food est un véritable reflet de la culture
-          européenne. Elle rassemble les habitants, transmet
-          les traditions et fait vivre les marchés et les rues.
-        </p>
-
-        <a href="../index.html" class="btn btn--primary">
-          Découvrir les autres régions
-        </a>
-
       </div>
 
     </section>
 
   </main>
 
-
   <!-- FOOTER -->
-
   <footer class="site-footer">
-
     <div class="footer-inner wrap">
-
-      <span>© 2026 StreetBites</span>
+      <span>© 2026 Roulotte</span>
 
       <span class="footer-links">
-        <a href="../index.html">Accueil</a>
-        <a href="#countries">Les pays</a>
+        <a href="index.html">Accueil</a>
+        <a href="#top">Retour en haut</a>
       </span>
-
     </div>
-
   </footer>
 
 </body>
