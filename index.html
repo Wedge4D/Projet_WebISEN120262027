@@ -1,11 +1,134 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title></title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Street food du monde</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Street food dans le monde</h1>
+
+  <header class="site-header wrap">
+    <a class="logo" href="#top">Roulotte</a>
+    <nav class="nav">
+      <a href="#continents">Régions</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="top" class="hero wrap">
+      <div>
+        <p class="eyebrow">Le tour du monde, une bouchée à la fois</p>
+        <h1>Le monde se mange <span class="accent">dans la rue.</span></h1>
+        <p class="lead">Des étals de Bangkok aux camions de Mexico, découvre les plats, les gestes et les histoires de la cuisine de rue.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="#continents">Explorer les régions</a>
+          <a class="btn btn--outline" href="#plats">Voir les plats</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="countries" aria-label="Pays">
+      <p>Mexique · Vietnam · Japon · Inde · Turquie · Maroc · Thaïlande · Colombie</p>
+    </section>
+
+    <section id="continents" class="section wrap">
+      <h2 class="section-title">Six régions, mille étals</h2>
+      <p class="section-intro">Chaque région a ses techniques, ses épices et ses horaires. Choisis ta destination.</p>
+      <div class="grid-regions">
+        <article class="card">
+          <div class="slot">Photo : marché de nuit</div>
+          <h3>Asie du Sud-Est</h3>
+          <p>Bouillons, grillades et woks sur des trottoirs animés.</p>
+        </article>
+        <article class="card">
+          <div class="slot">Photo : étal de brochettes</div>
+          <h3>Asie de l’Est</h3>
+          <p>Brochettes, raviolis et beignets servis à la minute.</p>
+        </article>
+        <article class="card">
+          <div class="slot">Photo : stand de chaat</div>
+          <h3>Asie du Sud</h3>
+          <p>Chaat, samosas et chai, entre épices et fritures.</p>
+        </article>
+        <article class="card">
+          <div class="slot">Photo : souk et grillades</div>
+          <h3>Moyen-Orient et Afrique du Nord</h3>
+          <p>Pains chauds, falafels et grillades épicées.</p>
+        </article>
+        <article class="card">
+          <div class="slot">Photo : camion à tacos</div>
+          <h3>Amérique latine</h3>
+          <p>Tortillas, maïs et sauces pimentées à emporter.</p>
+        </article>
+        <article class="card">
+          <div class="slot">Photo : marché de rue</div>
+          <h3>Europe</h3>
+          <p>Sandwichs, pâtisseries et frites des marchés et des fêtes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="plats" class="dark">
+      <div class="section wrap">
+        <h2 class="section-title">Quatre classiques à goûter</h2>
+        <p class="section-intro">Des plats que l’on mange debout, avec les doigts, en quelques minutes.</p>
+        <div class="grid-dishes">
+          <article class="dish">
+            <div class="slot slot--square slot--dark">Photo : tacos sur le gril</div>
+            <h3>Tacos al pastor</h3>
+            <p class="origin">Mexique</p>
+            <p class="desc">Porc mariné, ananas et coriandre dans une tortilla de maïs.</p>
+          </article>
+          <article class="dish">
+            <div class="slot slot--square slot--dark">Photo : sandwich bánh mì</div>
+            <h3>Bánh mì</h3>
+            <p class="origin">Vietnam</p>
+            <p class="desc">Baguette croustillante, viandes, herbes et légumes marinés.</p>
+          </article>
+          <article class="dish">
+            <div class="slot slot--square slot--dark">Photo : plaque à takoyaki</div>
+            <h3>Takoyaki</h3>
+            <p class="origin">Japon</p>
+            <p class="desc">Boulettes de pâte garnies, dorées sur plaque et nappées de sauce.</p>
+          </article>
+          <article class="dish">
+            <div class="slot slot--square slot--dark">Photo : falafels en friture</div>
+            <h3>Falafel</h3>
+            <p class="origin">Moyen-Orient</p>
+            <p class="desc">Beignets de pois chiches servis en pain avec sauce et crudités.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="newsletter" class="section wrap">
+      <div class="newsletter-box">
+        <div class="newsletter-text">
+          <h2>Une adresse de rue par semaine</h2>
+          <p>[TON TEXTE] Reçois une idée de plat et de lieu à découvrir.</p>
+        </div>
+        <div class="newsletter-form">
+          <div class="field">
+            <label for="email">Adresse e-mail</label>
+            <input id="email" type="email" placeholder="ton@email.fr">
+          </div>
+          <button type="button">S’abonner</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+      <span>© 2026 Roulotte</span>
+      <span class="footer-links">
+        <a href="#top">[Mentions légales]</a>
+        <a href="#top">[Contact]</a>
+      </span>
+    </div>
+  </footer>
+
 </body>
 </html>

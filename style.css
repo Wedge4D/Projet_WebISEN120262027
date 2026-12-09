@@ -1,1 +1,161 @@
 
+
+
+:root {
+  --accent: #C8301F;   /* rouge piment */
+  --ink: #1D1512;      /* texte principal / fond sombre */
+  --bg: #FBF6EE;       /* fond de page */
+  --muted: #5A4636;    /* texte secondaire */
+  --sand: #E7D8C0;     /* fond des emplacements photo, filets */
+  --yellow: #F5B82E;   /* curcuma */
+  --dark-slot: #3A2C25;
+}
+
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Inter, system-ui, sans-serif;
+}
+a { color: inherit; }
+a:hover { opacity: .8; }
+h1, h2, h3 { font-family: 'Space Grotesk', sans-serif; }
+
+.wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-left: 48px;
+  padding-right: 48px;
+  box-sizing: border-box;
+}
+.section { padding-top: 88px; padding-bottom: 88px; }
+.section-title { margin: 0 0 12px; font-size: clamp(30px, 4vw, 44px); }
+.section-intro { margin: 0 0 40px; color: var(--muted); font-size: 18px; max-width: 40em; line-height: 1.5; }
+
+/* ---------- Emplacements photo ---------- */
+.slot {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background: var(--sand);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+  font-size: 14px;
+  text-align: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+.slot--square { aspect-ratio: 1 / 1; }
+.slot--dark { background: var(--dark-slot); color: var(--sand); }
+
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.logo {
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 26px;
+  text-decoration: none;
+  color: var(--accent);
+}
+.nav { display: flex; flex-wrap: wrap; gap: 8px 28px; font-weight: 500; }
+.nav a { padding: 10px 0; }
+
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 28px;
+  border-radius: 999px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.btn--primary { background: var(--accent); color: #FFFFFF; }
+.btn--outline { border: 2px solid var(--ink); }
+
+
+.hero {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 48px;
+  align-items: center;
+  padding-top: 40px;
+  padding-bottom: 72px;
+}
+.eyebrow {
+  margin: 0 0 16px;
+  font-weight: 600;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  font-size: 13px;
+  color: var(--muted);
+}
+.hero h1 {
+  margin: 0 0 20px;
+  font-weight: 700;
+  font-size: clamp(40px, 6vw, 72px);
+  line-height: 1.02;
+}
+.accent { color: var(--accent); }
+.lead { margin: 0 0 32px; font-size: 19px; line-height: 1.55; color: var(--muted); max-width: 34em; }
+.actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+
+.countries { background: var(--yellow); padding: 18px 48px; }
+.countries p {
+  margin: 0 auto;
+  max-width: 1280px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+
+.grid-regions { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 40px 32px; }
+.card h3 { margin: 16px 0 6px; font-size: 22px; }
+.card p { margin: 0; color: var(--muted); line-height: 1.5; }
+
+
+.dark { background: var(--ink); }
+.dark .section-title { color: var(--bg); }
+.dark .section-intro { color: var(--sand); }
+.grid-dishes { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; }
+.dish h3 { margin: 16px 0 2px; font-size: 22px; color: var(--bg); }
+.dish .origin { margin: 0 0 6px; color: var(--yellow); font-weight: 600; font-size: 14px; }
+.dish .desc { margin: 0; color: var(--sand); line-height: 1.5; }
+
+
+
+.site-footer { border-top: 1px solid var(--sand); }
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 32px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.footer-links { display: flex; gap: 20px; }
+
+
+@media (max-width: 600px) {
+  .wrap { padding-left: 20px; padding-right: 20px; }
+  .countries { padding-left: 20px; padding-right: 20px; }
+  .section { padding-top: 56px; padding-bottom: 56px; }
+  .newsletter-box { padding: 28px; }
+}
