@@ -1,358 +1,278 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Street food en Afrique : Maroc et Sénégal</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Street Food du monde - Afrique</title>
 
-    body {
-      font-family: "Segoe UI", Arial, sans-serif;
-      background: #fdf6ec;
-      color: #333;
-      line-height: 1.7;
-    }
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
 
-    /* ---------- En-tête ---------- */
-    header {
-      background: linear-gradient(135deg, #e67e22, #c0392b);
-      color: white;
-      text-align: center;
-      padding: 60px 20px;
-    }
-    header h1 { font-size: 2.6rem; margin-bottom: 10px; }
-    header p { font-size: 1.15rem; opacity: 0.95; max-width: 700px; margin: 0 auto; }
-
-    /* ---------- Navigation ---------- */
-    nav {
-      background: #2c3e50;
-      text-align: center;
-      padding: 12px;
-      position: sticky;
-      top: 0;
-      z-index: 10;
-    }
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 0 16px;
-      font-weight: 600;
-    }
-    nav a:hover { color: #f39c12; }
-
-    main { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
-    section { margin-bottom: 70px; }
-
-    h2.titre {
-      font-size: 2rem;
-      color: #c0392b;
-      border-bottom: 3px solid #e67e22;
-      display: inline-block;
-      margin-bottom: 20px;
-    }
-    .intro { max-width: 800px; margin-bottom: 25px; }
-
-    /* ---------- Présentation des pays ---------- */
-    .pays-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-      gap: 30px;
-    }
-    .pays {
-      background: white;
-      border-radius: 14px;
-      overflow: hidden;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-    }
-    .pays-top {
-      padding: 25px;
-      color: white;
-      text-align: center;
-    }
-    .pays-top.maroc { background: linear-gradient(135deg, #c1272d, #8e1b20); }
-    .pays-top.senegal { background: linear-gradient(135deg, #00853f, #5a9e2f); }
-    .pays-top .drapeau { font-size: 3.5rem; }
-    .pays-top h3 { font-size: 1.8rem; }
-    .pays-body { padding: 25px; }
-    .pays-body p { margin-bottom: 15px; }
-
-    table.fiche { width: 100%; border-collapse: collapse; margin-top: 10px; }
-    table.fiche td { padding: 8px 6px; border-bottom: 1px solid #eee; font-size: 0.95rem; }
-    table.fiche td:first-child { font-weight: 700; color: #c0392b; width: 40%; }
-
-    /* ---------- Cartes de plats ---------- */
-    .cards {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
-      gap: 25px;
-    }
-    .card {
-      background: white;
-      border-radius: 14px;
-      padding: 25px;
-      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-      transition: transform 0.25s, box-shadow 0.25s;
-    }
-    .card:hover {
-      transform: translateY(-6px);
-      box-shadow: 0 8px 20px rgba(0,0,0,0.18);
-    }
-    .card .emoji { font-size: 3rem; margin-bottom: 8px; }
-    .card .tag {
-      display: inline-block;
-      background: #f39c12;
-      color: white;
-      font-size: 0.8rem;
-      padding: 2px 12px;
-      border-radius: 20px;
-      margin-bottom: 8px;
-    }
-    .card h3 { color: #2c3e50; margin-bottom: 8px; }
-    .card p { font-size: 0.95rem; margin-bottom: 10px; }
-    .card h4 { color: #c0392b; font-size: 0.95rem; margin: 10px 0 4px; }
-    .card ul { padding-left: 20px; font-size: 0.92rem; }
-    .card .savoir {
-      background: #fff4e0;
-      border-left: 4px solid #e67e22;
-      padding: 8px 12px;
-      margin-top: 12px;
-      font-size: 0.9rem;
-      border-radius: 4px;
-    }
-
-    /* ---------- Bandeau de séparation ---------- */
-    .bandeau {
-      padding: 14px 20px;
-      border-radius: 10px;
-      color: white;
-      font-size: 1.4rem;
-      font-weight: 700;
-      margin-bottom: 20px;
-    }
-    .bandeau.maroc { background: #c1272d; }
-    .bandeau.senegal { background: #00853f; }
-
-    /* ---------- Pied de page ---------- */
-    footer {
-      background: #2c3e50;
-      color: white;
-      text-align: center;
-      padding: 25px 20px;
-      font-size: 0.9rem;
-    }
-    footer a { color: #f39c12; text-decoration: none; }
-
-    @media (max-width: 600px) {
-      header h1 { font-size: 1.8rem; }
-      nav a { display: block; margin: 6px 0; }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-  <header id="haut">
-    <h1>🌍 La street food en Afrique</h1>
-    <p>Voyage gourmand entre le Maroc, au nord du continent, et le Sénégal, en Afrique de l'Ouest.</p>
-  </header>
+  <!-- HEADER -->
+  <header class="site-header wrap">
+    <a class="logo" href="index.html">STREETBITES.</a>
 
-  <nav>
-    <a href="#presentation">📍 Les pays</a>
-    <a href="#plats-maroc">🇲🇦 Plats du Maroc</a>
-    <a href="#plats-senegal">🇸🇳 Plats du Sénégal</a>
-  </nav>
+    <nav class="nav">
+      <a href="index.html">Accueil</a>
+      <a href="#pays">Les pays</a>
+      <a href="#plats">Les spécialités</a>
+    </nav>
+  </header>
 
   <main>
 
-    <!-- ========== PRÉSENTATION DES PAYS ========== -->
-    <section id="presentation">
-      <h2 class="titre">📍 Présentation des deux pays</h2>
-      <p class="intro">
-        L'Afrique est un continent immense, et sa cuisine varie beaucoup d'une région à l'autre.
-        Pour cette page, nous avons choisi deux pays aux traditions culinaires très différentes :
-        le Maroc, tourné vers la Méditerranée et l'Atlantique, et le Sénégal, situé sur la côte atlantique de l'Afrique de l'Ouest.
+    <!-- HERO -->
+    <section class="hero wrap africa-hero">
+      <div>
+        <p class="eyebrow">Street food autour du monde · Afrique</p>
+
+        <h1>
+          L'Afrique se découvre
+          <span class="accent">dans la rue.</span>
+        </h1>
+
+        <p class="lead">
+          Des souks parfumés du Maroc aux étals animés de Dakar,
+          découvre une cuisine généreuse, épicée et pleine de convivialité.
+        </p>
+
+        <div class="actions">
+          <a class="btn btn--primary" href="#plats">Découvrir les plats</a>
+          <a class="btn btn--outline" href="#pays">Explorer les pays</a>
+        </div>
+      </div>
+
+      <div class="slot africa-main-photo">
+        <img src="images/image-street-food-afrique.jpg" alt="Marché de street food africain">
+      </div>
+    </section>
+
+
+    <!-- BANDEAU -->
+    <section class="countries">
+      <p>Maroc · Sénégal</p>
+    </section>
+
+
+    <!-- PAYS -->
+    <section id="pays" class="section wrap">
+
+      <h2 class="section-title">Un continent, mille saveurs</h2>
+
+      <p class="section-intro">
+        D'un pays à l'autre, la cuisine africaine change complètement.
+        Découvre deux destinations emblématiques de la street food : le Maroc, au nord,
+        et le Sénégal, en Afrique de l'Ouest.
       </p>
 
-      <div class="pays-grid">
+      <div class="grid-regions">
 
-        <!-- Maroc -->
-        <div class="pays">
-          <div class="pays-top maroc">
-            <div class="drapeau">🇲🇦</div>
-            <h3>Le Maroc</h3>
+        <!-- MAROC -->
+        <article class="card">
+          <div class="slot">
+            <img src="images/stand-marocain.jpg" alt="Marché de street food au Maroc">
           </div>
-          <div class="pays-body">
-            <p>
-              Le Maroc est un royaume d'Afrique du Nord, bordé par la mer Méditerranée et l'océan Atlantique.
-              Son territoire mêle montagnes de l'Atlas, désert du Sahara et grandes villes comme Casablanca,
-              Marrakech ou Fès. Sa culture est le fruit d'un riche mélange d'influences berbères, arabes,
-              andalouses et françaises.
-            </p>
-            <p>
-              <strong>Sa cuisine</strong> est connue dans le monde entier pour l'usage des épices
-              (cumin, paprika, gingembre, safran), des herbes fraîches, des légumineuses et du mélange
-              sucré-salé. La street food y est très vivante dans les médinas et sur la célèbre place Jemaa el-Fna à Marrakech.
-            </p>
-            <table class="fiche">
-              <tr><td>Capitale</td><td>Rabat</td></tr>
-              <tr><td>Langues</td><td>Arabe et amazigh (le français est très utilisé)</td></tr>
-              <tr><td>Monnaie</td><td>Dirham marocain (MAD)</td></tr>
-              <tr><td>Population</td><td>Environ 37 millions d'habitants</td></tr>
-              <tr><td>Religion principale</td><td>Islam</td></tr>
-            </table>
-          </div>
-        </div>
+          <h3>Maroc 🇲🇦</h3>
+          <p>
+            Royaume d'Afrique du Nord, entre Méditerranée, Atlantique et désert du Sahara.
+            Sa cuisine mélange épices, herbes fraîches et influences berbères, arabes et andalouses,
+            avec une street food très vivante dans les médinas et sur la place Jemaa el-Fna à Marrakech.
+          </p>
+        </article>
 
-        <!-- Sénégal -->
-        <div class="pays">
-          <div class="pays-top senegal">
-            <div class="drapeau">🇸🇳</div>
-            <h3>Le Sénégal</h3>
+
+        <!-- SENEGAL -->
+        <article class="card">
+          <div class="slot">
+            <img src="images/stand-senegalais.jpg" alt="Étal de street food au Sénégal">
           </div>
-          <div class="pays-body">
-            <p>
-              Le Sénégal est un pays d'Afrique de l'Ouest situé sur la côte atlantique.
-              Sa capitale, Dakar, est une grande ville portuaire très animée. Le pays est réputé pour
-              son accueil, appelé la <em>teranga</em> (« hospitalité » en wolof), ainsi que pour sa musique,
-              son artisanat et sa vie de quartier.
-            </p>
-            <p>
-              <strong>Sa cuisine</strong> repose beaucoup sur le poisson, le riz, les oignons,
-              le citron et le piment. Elle s'est construite avec les influences des peuples
-              wolof, peul, sérère et d'autres, et on la retrouve dans la rue sous forme de grillades,
-              beignets et chaussons.
-            </p>
-            <table class="fiche">
-              <tr><td>Capitale</td><td>Dakar</td></tr>
-              <tr><td>Langues</td><td>Français (officiel), wolof très parlé</td></tr>
-              <tr><td>Monnaie</td><td>Franc CFA (XOF)</td></tr>
-              <tr><td>Population</td><td>Environ 18 millions d'habitants</td></tr>
-              <tr><td>Religion principale</td><td>Islam</td></tr>
-            </table>
-          </div>
-        </div>
+          <h3>Sénégal 🇸🇳</h3>
+          <p>
+            Pays d'Afrique de l'Ouest connu pour sa « teranga », l'hospitalité à la sénégalaise.
+            Sa cuisine repose sur le poisson, l'oignon, le citron et le piment,
+            et on la retrouve dans les rues de Dakar sous forme de grillades, de beignets et de chaussons.
+          </p>
+        </article>
 
       </div>
     </section>
 
-    <!-- ========== PLATS DU MAROC ========== -->
-    <section id="plats-maroc">
-      <div class="bandeau maroc">🇲🇦 Street food du Maroc</div>
-      <p class="intro">
-        Au Maroc, on mange dans la rue à toute heure : soupes chaudes le soir,
-        beignets au marché, crêpes au petit-déjeuner. Voici trois incontournables.
-      </p>
 
-      <div class="cards">
-        <article class="card">
-          <div class="emoji">🍲</div>
-          <span class="tag">Soupe</span>
-          <h3>La Harira</h3>
-          <p>Soupe épaisse, parfumée et réconfortante, c'est le plat emblématique du Ramadan, servi pour rompre le jeûne.</p>
-          <h4>Ingrédients principaux</h4>
-          <ul>
-            <li>Tomates</li>
-            <li>Lentilles et pois chiches</li>
-            <li>Coriandre, persil et céleri</li>
-            <li>Vermicelle ou riz</li>
-            <li>Parfois un peu de viande</li>
-          </ul>
-          <div class="savoir">💡 On la sert souvent avec des dattes et du citron.</div>
-        </article>
+    <!-- PLATS -->
+    <section id="plats" class="dark">
 
-        <article class="card">
-          <div class="emoji">🥔</div>
-          <span class="tag">Beignet</span>
-          <h3>La Maakouda</h3>
-          <p>Galette frite de pommes de terre écrasées, croustillante dehors et moelleuse dedans, très populaire dans les marchés.</p>
-          <h4>Ingrédients principaux</h4>
-          <ul>
-            <li>Pommes de terre</li>
-            <li>Ail, cumin et coriandre</li>
-            <li>Persil</li>
-            <li>Huile pour la friture</li>
-          </ul>
-          <div class="savoir">💡 On la glisse souvent dans un pain avec de la harissa pour en faire un sandwich.</div>
-        </article>
+      <div class="section wrap">
 
-        <article class="card">
-          <div class="emoji">🥞</div>
-          <span class="tag">Crêpe feuilletée</span>
-          <h3>Le Msemen</h3>
-          <p>Crêpe carrée feuilletée, cuite à la poêle, que l'on mange nature, sucrée ou salée.</p>
-          <h4>Ingrédients principaux</h4>
-          <ul>
-            <li>Farine et semoule fine</li>
-            <li>Eau et sel</li>
-            <li>Beurre ou huile pour le feuilletage</li>
-          </ul>
-          <div class="savoir">💡 Au petit-déjeuner, on l'accompagne de miel, de beurre et de thé à la menthe.</div>
-        </article>
+        <h2 class="section-title">Les incontournables de la rue</h2>
+
+        <p class="section-intro">
+          Six spécialités emblématiques à découvrir lors d'un voyage
+          culinaire à travers l'Afrique : trois au Maroc, trois au Sénégal.
+        </p>
+
+        <div class="grid-dishes">
+
+          <!-- HARIRA -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              <img src="images/harira.jpg" alt="Harira marocaine servie avec des dattes">
+            </div>
+
+            <h3>Harira</h3>
+
+            <p class="origin">🇲🇦 Maroc</p>
+
+            <p class="desc">
+              Soupe épaisse à base de tomates, de lentilles, de pois chiches
+              et d'herbes fraîches. C'est le plat emblématique du Ramadan,
+              souvent servi avec des dattes.
+            </p>
+          </article>
+
+
+          <!-- MAAKOUDA -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              <img src="images/maakouda.jpg" alt="Maakouda, galettes de pommes de terre frites">
+            </div>
+
+            <h3>Maakouda</h3>
+
+            <p class="origin">🇲🇦 Maroc</p>
+
+            <p class="desc">
+              Galettes frites de pommes de terre écrasées, parfumées au cumin,
+              à l'ail et à la coriandre. On les glisse souvent dans un pain
+              avec de la harissa.
+            </p>
+          </article>
+
+
+          <!-- MSEMEN -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              <img src="images/msemen.jpg" alt="Msemen, crêpes feuilletées marocaines">
+            </div>
+
+            <h3>Msemen</h3>
+
+            <p class="origin">🇲🇦 Maroc</p>
+
+            <p class="desc">
+              Crêpe carrée feuilletée cuite à la poêle, nature, sucrée ou salée.
+              Au petit-déjeuner, elle se déguste avec du miel et du thé à la menthe.
+            </p>
+          </article>
+
+
+          <!-- DIBI -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              <img src="images/dibi.jpg" alt="Dibi sénégalais, mouton grillé aux oignons">
+            </div>
+
+            <h3>Dibi</h3>
+
+            <p class="origin">🇸🇳 Sénégal · Dakar</p>
+
+            <p class="desc">
+              Viande de mouton grillée au feu de bois, découpée sur une planche
+              et servie avec des oignons, de la moutarde et du piment.
+              Le repas typique du soir dans les rues de Dakar.
+            </p>
+          </article>
+
+
+          <!-- FATAYA -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              <img src="images/fataya.jpg" alt="Fataya sénégalais, chaussons frits">
+            </div>
+
+            <h3>Fataya</h3>
+
+            <p class="origin">🇸🇳 Sénégal</p>
+
+            <p class="desc">
+              Petits chaussons frits à la pâte croustillante, farcis de poisson
+              ou de viande épicée. Un snack très populaire, accompagné
+              d'une sauce pimentée.
+            </p>
+          </article>
+
+
+          <!-- PASTELS -->
+          <article class="dish">
+            <div class="slot slot--square slot--dark">
+              <img src="images/pastels.jpg" alt="Pastels sénégalais au poisson">
+            </div>
+
+            <h3>Pastels</h3>
+
+            <p class="origin">🇸🇳 Sénégal</p>
+
+            <p class="desc">
+              Beignets en demi-lune fourrés de poisson épicé et servis avec
+              une sauce tomate-oignon. Très appréciés pendant le Ramadan
+              et les fêtes.
+            </p>
+          </article>
+
+        </div>
       </div>
     </section>
 
-    <!-- ========== PLATS DU SÉNÉGAL ========== -->
-    <section id="plats-senegal">
-      <div class="bandeau senegal">🇸🇳 Street food du Sénégal</div>
-      <p class="intro">
-        À Dakar et dans les autres villes, les vendeurs installent leurs étals au bord des routes
-        et des marchés. Le piment, l'oignon et le poisson sont partout. Voici trois spécialités à connaître.
-      </p>
 
-      <div class="cards">
-        <article class="card">
-          <div class="emoji">🍖</div>
-          <span class="tag">Grillade</span>
-          <h3>Le Dibi</h3>
-          <p>Viande de mouton grillée au feu de bois, découpée sur une planche et servie bien chaude, très appréciée le soir.</p>
-          <h4>Ingrédients principaux</h4>
-          <ul>
-            <li>Viande de mouton</li>
-            <li>Oignons émincés</li>
-            <li>Moutarde et poivre</li>
-            <li>Piment</li>
-          </ul>
-          <div class="savoir">💡 On le mange avec du pain, directement dans la rue.</div>
-        </article>
+    <!-- SECTION DECOUVERTE -->
+    <section class="section wrap">
 
-        <article class="card">
-          <div class="emoji">🥟</div>
-          <span class="tag">Chausson</span>
-          <h3>Les Fataya</h3>
-          <p>Petits chaussons frits à la pâte croustillante, farcis de poisson ou de viande épicée.</p>
-          <h4>Ingrédients principaux</h4>
-          <ul>
-            <li>Pâte à base de farine</li>
-            <li>Poisson ou viande hachée</li>
-            <li>Oignon, ail et piment</li>
-            <li>Huile pour la friture</li>
-          </ul>
-          <div class="savoir">💡 Idéal en snack, souvent accompagné d'une sauce pimentée.</div>
-        </article>
+      <div class="discovery">
 
-        <article class="card">
-          <div class="emoji">🐟</div>
-          <span class="tag">Beignet de poisson</span>
-          <h3>Les Pastels</h3>
-          <p>Beignets en forme de demi-lune, fourrés de poisson épicé et servis avec une sauce tomate-oignon.</p>
-          <h4>Ingrédients principaux</h4>
-          <ul>
-            <li>Pâte à base de farine</li>
-            <li>Poisson émietté</li>
-            <li>Persil, oignon et piment</li>
-            <li>Sauce tomate-oignon</li>
-          </ul>
-          <div class="savoir">💡 Très populaires pendant le Ramadan et les fêtes.</div>
-        </article>
+        <div>
+          <p class="eyebrow">Un voyage culinaire</p>
+
+          <h2 class="section-title">
+            Bien plus que de la nourriture.
+          </h2>
+
+          <p class="section-intro">
+            En Afrique, la street food fait partie du quotidien.
+            Les marchés et les étals de rue sont des lieux de rencontre,
+            de partage et de transmission des traditions locales.
+          </p>
+
+          <a class="btn btn--primary" href="index.html">
+            Retour à l'accueil
+          </a>
+        </div>
+
+        <div class="slot discovery-photo">
+          <img src="images/marche-afrique.jpg" alt="Marché traditionnel africain">
+        </div>
+
       </div>
+
     </section>
 
   </main>
 
-  <footer>
-    <p>TP Développement Web — La nourriture dans le monde : Afrique (Maroc et Sénégal)</p>
-    <p><a href="#haut">⬆ Retour en haut</a></p>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-inner wrap">
+
+      <span>© 2026 StreetBites</span>
+
+      <span class="footer-links">
+        <a href="index.html">Accueil</a>
+        <a href="#top">Contact</a>
+      </span>
+
+    </div>
   </footer>
 
 </body>
