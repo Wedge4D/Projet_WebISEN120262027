@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Street food en Afrique</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #fdf6ec;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #e67e22, #c0392b);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+    header h1 { font-size: 2.4rem; margin-bottom: 10px; }
+    header p { font-size: 1.1rem; opacity: 0.95; }
+
+    nav {
+      background: #2c3e50;
+      text-align: center;
+      padding: 12px;
+      position: sticky;
+      top: 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 18px;
+      font-weight: 600;
+    }
+    nav a:hover { color: #f39c12; }
+
+    main { max-width: 1100px; margin: 0 auto; padding: 30px 20px; }
+
+    section { margin-bottom: 60px; }
+
+    section h2 {
+      font-size: 2rem;
+      color: #c0392b;
+      border-bottom: 3px solid #e67e22;
+      display: inline-block;
+      margin-bottom: 15px;
+    }
+    .intro { margin-bottom: 25px; max-width: 800px; }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 8px 20px rgba(0,0,0,0.18);
+    }
+    .card .emoji { font-size: 3rem; margin-bottom: 10px; }
+    .card h3 { color: #2c3e50; margin-bottom: 8px; }
+    .card .tag {
+      display: inline-block;
+      background: #f39c12;
+      color: white;
+      font-size: 0.8rem;
+      padding: 2px 10px;
+      border-radius: 20px;
+      margin-bottom: 10px;
+    }
+    .card p { font-size: 0.95rem; margin-bottom: 8px; }
+    .card strong { color: #c0392b; }
+
+    footer {
+      background: #2c3e50;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 1.8rem; }
+      nav a { display: block; margin: 6px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌍 La street food en Afrique</h1>
+    <p>Découverte de saveurs du Maroc et du Sénégal</p>
+  </header>
+
+  <nav>
+    <a href="#maroc">🇲🇦 Maroc</a>
+    <a href="#senegal">🇸🇳 Sénégal</a>
+  </nav>
+
+  <main>
+
+    <!-- MAROC -->
+    <section id="maroc">
+      <h2>🇲🇦 Maroc</h2>
+      <p class="intro">
+        Au Maroc, la street food se vit dans les souks et sur les places comme Jemaa el-Fna à Marrakech.
+        Les saveurs mélangent épices, herbes fraîches et influences berbères, arabes et méditerranéennes.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="emoji">🍲</div>
+          <span class="tag">Soupe</span>
+          <h3>La Harira</h3>
+          <p>Soupe épaisse à base de tomates, lentilles, pois chiches, coriandre et céleri, parfois avec un peu de viande.</p>
+          <p><strong>À savoir :</strong> c'est le plat emblématique du Ramadan, souvent servi avec des dattes.</p>
+        </article>
+
+        <article class="card">
+          <div class="emoji">🥔</div>
+          <span class="tag">Beignet</span>
+          <h3>La Maakouda</h3>
+          <p>Galette frite de pommes de terre écrasées, épicée au cumin, ail et coriandre.</p>
+          <p><strong>À savoir :</strong> on la mange souvent dans un sandwich avec de la harissa.</p>
+        </article>
+
+        <article class="card">
+          <div class="emoji">🥞</div>
+          <span class="tag">Crêpe feuilletée</span>
+          <h3>Le Msemen</h3>
+          <p>Crêpe carrée feuilletée cuite à la poêle, qui se mange nature ou fourrée.</p>
+          <p><strong>À savoir :</strong> au petit-déjeuner, on le sert avec du miel, du beurre et un thé à la menthe.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SENEGAL -->
+    <section id="senegal">
+      <h2>🇸🇳 Sénégal</h2>
+      <p class="intro">
+        Au Sénégal, la street food est partout, surtout à Dakar : étals en bord de route, marchands ambulants
+        et petites gargotes. La cuisine est riche en poisson, oignons, piment et citron.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <div class="emoji">🍖</div>
+          <span class="tag">Grillade</span>
+          <h3>Le Dibi</h3>
+          <p>Viande de mouton grillée au feu de bois, découpée sur une planche et servie avec des oignons et de la moutarde.</p>
+          <p><strong>À savoir :</strong> c'est le repas typique du soir, surtout à Dakar.</p>
+        </article>
+
+        <article class="card">
+          <div class="emoji">🥟</div>
+          <span class="tag">Chausson</span>
+          <h3>Les Fataya</h3>
+          <p>Petits chaussons frits farcis de poisson ou de viande épicée, avec une pâte croustillante.</p>
+          <p><strong>À savoir :</strong> on les mange en snack ou à l'apéritif, avec une sauce pimentée.</p>
+        </article>
+
+        <article class="card">
+          <div class="emoji">🐟</div>
+          <span class="tag">Beignet de poisson</span>
+          <h3>Les Pastels</h3>
+          <p>Beignets de pâte garnis de poisson épicé, servis avec une sauce tomate-oignon.</p>
+          <p><strong>À savoir :</strong> c'est un plat très populaire pendant le Ramadan et les fêtes.</p>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>TP Développement Web — La nourriture dans le monde : Afrique</p>
+  </footer>
+
+</body>
+</html>
